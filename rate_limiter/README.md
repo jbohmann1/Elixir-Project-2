@@ -2,17 +2,12 @@
 
 **Plan**
 
-## Scaffold a new Mix project.
-
-## Design a RateLimiter as a GenServer using a token-bucket (rate + capacity).
-
-## Implement a lazy refill using System.monotonic_time/1.
-
-## Expose a small, clean API: start_link/1 and allow/2.
-
-## Write ExUnit tests; iterate until green.
-
-## (Stretch) Add allow_until/3 and ETS-backed multi-key limiting.
+**-Scaffold a new Mix project.**
+**-Design a RateLimiter as a GenServer using a token-bucket (rate + capacity).**
+**-Implement a lazy refill using System.monotonic_time/1.**
+**-Expose a small, clean API: start_link/1 and allow/2.**
+**-Write ExUnit tests; iterate until green.**
+**-(Stretch) Add allow_until/3 and ETS-backed multi-key limiting.**
 
 ## Installation
 
